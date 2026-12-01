@@ -7,8 +7,9 @@ ARG PEBBLEOS_SDK_VERSION=0.1.18
 
 ENV PEBBLEOS_SDK_VERSION=$PEBBLEOS_SDK_VERSION
 
-# Set default shell during Docker image build to bash
-SHELL ["/bin/bash", "-c"]
+# Set default shell during Docker image build to bash, failing a pipeline
+# when any of its commands fails, such as a download piped to a shell
+SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Set non-interactive frontend for apt-get to skip any user confirmations
 ENV DEBIAN_FRONTEND=noninteractive
