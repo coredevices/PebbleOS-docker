@@ -1,7 +1,7 @@
 # Copyright (c) 2025 Core Devices LLC
 # SPDX-License-Identifier: Apache-2.0
 
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 ARG PEBBLEOS_SDK_VERSION=0.1.19
 
@@ -30,6 +30,7 @@ RUN apt-get -y update && \
     gettext \
     libfreetype6-dev \
     libclang-dev \
+    libclang-rt-dev \
     libglib2.0-dev \
     libgtk-3-dev \
     libncurses-dev \
