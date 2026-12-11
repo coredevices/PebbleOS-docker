@@ -28,6 +28,7 @@ RUN apt-get -y update && \
     gperf \
     git \
     gettext \
+    lcov \
     libfreetype6-dev \
     libclang-dev \
     libclang-rt-dev \
@@ -36,6 +37,7 @@ RUN apt-get -y update && \
     libncurses-dev \
     librsvg2-bin \
     libsdl2-dev \
+    llvm \
     make \
     ninja-build \
     nodejs \
