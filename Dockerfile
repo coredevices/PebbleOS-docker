@@ -3,7 +3,7 @@
 
 FROM ubuntu:26.04
 
-ARG PEBBLEOS_SDK_VERSION=0.1.20
+ARG PEBBLEOS_SDK_VERSION=0.1.21
 
 ENV PEBBLEOS_SDK_VERSION=$PEBBLEOS_SDK_VERSION
 
@@ -51,7 +51,7 @@ RUN apt-get -y update && \
 
 # Install latest Doxygen
 # The version of Doxygen in Ubuntu's repos is old, and generates docs with missing functions
-RUN wget -O doxygen.tar.gz "https://www.doxygen.nl/files/doxygen-1.14.0.linux.bin.tar.gz" && \
+RUN wget -O doxygen.tar.gz "https://github.com/doxygen/doxygen/releases/download/Release_1_14_0/doxygen-1.14.0.linux.bin.tar.gz" && \
     tar xf doxygen.tar.gz && \
     mv doxygen-1.14.0/bin/* /usr/bin/ && \
     rm -r doxygen-1.14.0 doxygen.tar.gz
